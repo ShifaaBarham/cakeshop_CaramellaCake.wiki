@@ -8,3 +8,5 @@ How the Feature Works:
 Order Creation: Users can create a new logistics order by specifying the pickup location, delivery address, and delivery option. By default, the order status is set to "pending."
 
 Status Updates: The order status is updated as it progresses. When an order moves to "in_progress" or "completed," the user receives an email notification, keeping them informed of the order’s progress.
+djifhdi uhdug duhguhd hugh hgu idhhg jdhj dhcshdhg hrg rjg
+
